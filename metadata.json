@@ -1,0 +1,5 @@
+{
+  "name": "ClearCut AI",
+  "description": "Professional background removal and replacement tool using Gemini 2.5 Flash Image models.",
+  "requestFramePermissions": []
+}
